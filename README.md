@@ -236,7 +236,7 @@
 - [CrispStrobe/CrispASR](https://github.com/CrispStrobe/CrispASR) - C++ ggml runtime hub for multilingual ASR and TTS models: Cohere Transcribe, Parakeet TDT, Voxtral, Canary 1B v2, etc, plus universal forced alignment, and more
 - [Luce-Org/lucebox](https://github.com/Luce-Org/lucebox) - Lucebox inference engine for heterogeneous hardware & consumer GPUs
 - [ROCm/FastFlowLM](https://github.com/ROCm/FastFlowLM) - Run LLMs on AMD Ryzen™ AI NPUs in minutes; purpose-built and deeply optimized for the AMD NPUs.
-- [fcitx5-vinput/fcitx5-vinput](https://github.com/fcitx5-vinput/fcitx5-vinput) - Voice input for Fcitx5 — local and cloud ASR, LLM rewriting, cross-distro packages
+- [vinput-universe/vinput](https://github.com/vinput-universe/vinput) - Voice input for Linux desktops (Fcitx5, Fcitx4, IBus) — local and cloud ASR, LLM rewriting
 - [cactus-compute/engine](https://github.com/cactus-compute/engine) - 2bit quants, kernels and runtime for consumer devices.
 - [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:
 - [TechEmpower/FrameworkBenchmarks](https://github.com/TechEmpower/FrameworkBenchmarks) - Source for the TechEmpower Framework Benchmarks project
@@ -501,7 +501,7 @@
 - [gastownhall/beads](https://github.com/gastownhall/beads) - Beads - A memory upgrade for your coding agent
 - [luckfu/gemini-hands](https://github.com/luckfu/gemini-hands) - Local MCP hands for Gemini on the web: read files, search code, run commands through Tailscale or Cloudflare.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - An (experimental) CLI for the Gemini API
-- [nsgo-dev/pet-app](https://github.com/nsgo-dev/pet-app) - A desktop pet for macOS and Linux built with NSGo, and the embeddable pet engine behind it
+- [nsgo-dev/nspet](https://github.com/nsgo-dev/nspet) - A desktop pet for macOS and Linux built with NSGo, and the embeddable pet engine behind it
 - [qmuntal/stateless](https://github.com/qmuntal/stateless) - Go library for creating finite state machines
 - [felinics/Memoh](https://github.com/felinics/Memoh) - ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so
 - [caelyreth/untie](https://github.com/caelyreth/untie) - Pure-Go TeX and Typst math renderer for native UIs and MyGo
@@ -1592,7 +1592,7 @@
 - [longzheng268/KeymouseGo](https://github.com/longzheng268/KeymouseGo) - 顺便给arm64的UOS20做适配的分发包|类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 | automate mouse clicks and keyboard input
 - [unitagain/WenShape](https://github.com/unitagain/WenShape) - WenShape文枢(原NOVIX写作):深度上下文感知的智能体小说创作系统/A Deep Context-Aware Agent-Based Novel Creation System
 - [white0dew/XiaohongshuSkills](https://github.com/white0dew/XiaohongshuSkills) - 支持小红书自动发布、自动评论、自动检索的 Skill。支持 OpenClaw、Codex、CC 等
-- [droidrun/mobilerun](https://github.com/droidrun/mobilerun) - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test ap
+- [droidrun/mobilerun](https://github.com/droidrun/mobilerun) - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and ph
 - [ISON-format/ison](https://github.com/ISON-format/ison) - 🔥 Token-efficient JSON alternative for LLMs & agentic AI — same data, fewer tokens. Python · JS/TS · Rust · Go · C++
 - [p-e-w/heretic](https://github.com/p-e-w/heretic) - Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 - [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) - Personal memory across agents
@@ -2461,7 +2461,7 @@
 - [lance-format/lance](https://github.com/lance-format/lance) - Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and 
 - [raine/workmux](https://github.com/raine/workmux) - git worktrees + tmux windows for zero-friction parallel dev
 - [boa-dev/boa](https://github.com/boa-dev/boa) - Boa is an embeddable Javascript engine written in Rust.
-- [Epistates/pmetal](https://github.com/Epistates/pmetal) - PMetal: high-performance Apple Silicon framework for local LLM inference, LoRA/QLoRA fine-tuning, serving, quantization, and MLX/Metal acceleration.
+- [Epistates/pmetal](https://github.com/Epistates/pmetal) - Apple Silicon ML framework in Rust for LLM, VLM, speech, and image inference, fine-tuning (LoRA/QLoRA/DoRA, GRPO, DPO, distillation), and serving on MLX, Metal, and ANE—with NVFP4/GGUF quantization, S
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [TobiasNorlund/ui-act](https://github.com/TobiasNorlund/ui-act) - A seamless Computer Use agent for Linux
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) - ⚓ A collection of high-performance JavaScript tools.
